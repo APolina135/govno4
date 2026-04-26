@@ -1,0 +1,157 @@
+body {
+    font-family: sans-serif;
+    color: #2c4242;
+    background-image: linear-gradient(to top, #9ACD32,  LightSkyBlue,  #4169E1);
+}
+
+header {
+    font-family: sans-serif;
+    background-image: linear-gradient(to right, #80c2e5, white, #e1eaea);
+}
+
+.a {
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: #0e3d66;
+    background-color: #a1bdcc;
+    margin: 6px;
+    position: absolute;
+    top: 20px;
+    right: 50%;
+    font-size: 10px;
+    
+}
+
+.c {
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    
+    background-color: #3493c6;
+    margin: 6px;
+    position: absolute;
+    top: 20px;
+    right: 32%;
+    font-size: 10px;
+    
+}
+
+.k {
+    
+    padding: 10px;
+    border-radius: 10px;
+    color: azure;
+    background-color: #3493c6;
+    margin: 6px;
+    position: absolute;
+    top: 20px;
+    right: 15%;
+    font-size: 10px;
+    text-decoration: none;
+    
+}
+
+.o {
+    
+    padding: 10px;
+    border-radius: 10px;
+    color: azure;
+    
+    background-color: #3493c6;
+    margin: 6px;
+    position: absolute;
+    top: 20px;
+    right: 5%;
+    font-size: 10px;
+    text-decoration: none;
+    
+}
+
+ .input {
+        margin: 30px;
+        
+        border: none;
+        outline: none;
+        max-width: 1000px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 9999px;
+        box-shadow: inset 2px 5px 10px rgb(163, 213, 206);
+        color: #465656;
+        position: absolute;
+        top: 1px;
+        left: 12%;
+        background-color: aliceblue;
+    
+      }
+
+ a:hover {
+         
+        scale: 2;
+        color: #e6f7ff;
+        transition: 0.5s ease-out;
+        font-size: 20;
+        text-decoration: none;
+    
+    }
+
+h1 {
+    font-family: Arial Narrow, sans-serif;
+    font-size: 30;
+    position: absolute;
+    top: 0%;
+    left: 1%;
+}
+
+.t1 {
+    font-family:Trebuchet MS, sans-serif;
+    font-size: 15px;
+    position: absolute;
+    top: 15%;
+    left: 1%;
+    text-align: left;
+    width: 45%;
+    margin-left: 0;
+    border-radius: 10px;
+    padding-left: 10px;
+    
+    
+    font-stretch: narrower;
+    background-color: rgb(226, 234, 237);
+    display: flex; 
+    
+    
+
+    
+}
+
+.v {
+    position: absolute;
+    top: 57%;
+    left: 1%;
+}
+
+.im1 {
+    position: absolute;
+    left: 47%;
+    top: 15%;
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
